@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
     <title>Accueil</title>
 </head>
 <body>
@@ -48,33 +49,37 @@
         <section class="filtres">
             <h2>Filtrer la programmation</h2>
             <form action="/concerts.html" method="get" aria-label="Filtrer par style et par mois">
-                <label for="style">Style :</label>
-                <select name="style" id="style">
-                    <option value="">Tous</option>
-                    <option value="rock">Rock</option>
-                    <option value="electro">Electro</option>
-                    <option value="jazz">Jazz</option>
-                    <option value="tous styles">Tous styles</option>
-                    <option value="chanson">Chanson</option>
-                    <option value="rap">Rap</option>
-                </select>
+                <div class="filtre-champ">
+                    <label for="style">Style :</label>
+                    <select name="style" id="style">
+                        <option value="">Tous</option>
+                        <option value="rock">Rock</option>
+                        <option value="electro">Electro</option>
+                        <option value="jazz">Jazz</option>
+                        <option value="tous styles">Tous styles</option>
+                        <option value="chanson">Chanson</option>
+                        <option value="rap">Rap</option>
+                    </select>
+                </div>
 
-                <label for="mois">Mois :</label>
-                <select name="mois" id="mois">
-                    <option value="">Tous</option>
-                    <option value="janvier">Janvier</option>
-                    <option value="février">Février</option>
-                    <option value="mars">Mars</option>
-                    <option value="avril">Avril</option>
-                    <option value="mai">Mai</option>
-                    <option value="juin">Juin</option>
-                    <option value="juillet">Juillet</option>
-                    <option value="août">Août</option>
-                    <option value="septembre">Septembre</option>
-                    <option value="octobre">Octobre</option>
-                    <option value="novembre">Novembre</option>
-                    <option value="décembre">Décembre</option>
-                </select>
+                <div class="filtre-champ">
+                    <label for="mois">Mois :</label>
+                    <select name="mois" id="mois">
+                        <option value="">Tous</option>
+                        <option value="janvier">Janvier</option>
+                        <option value="février">Février</option>
+                        <option value="mars">Mars</option>
+                        <option value="avril">Avril</option>
+                        <option value="mai">Mai</option>
+                        <option value="juin">Juin</option>
+                        <option value="juillet">Juillet</option>
+                        <option value="août">Août</option>
+                        <option value="septembre">Septembre</option>
+                        <option value="octobre">Octobre</option>
+                        <option value="novembre">Novembre</option>
+                        <option value="décembre">Décembre</option>
+                    </select>
+                </div>
                 <button type="submit">Filtrer</button>
             </form>
         </section>
@@ -83,48 +88,48 @@
             <img src="/medias/item-1-les-abeilles-electriques.jpg" alt="une guitariste sur scène, lumières chaudes" height="208px" width="320px">
             <br><span class="genre">Rock</span>
             <h3>Les Abeilles Électriques</h3>
-            <img src="/icône/calendrier.svg" alt="Calendrier"> <p>Ven. 15 janv.· 20 h 30</p>
-            <img src="/icône/lieu.svg" alt="Lieu"> <p>Grande salle · 18€</p>
+            <p class="card-info"><img src="/icône/calendrier.svg" alt=""><span>Ven. 15 janv.· 20 h 30</span></p>
+            <p class="card-info"><img src="/icône/lieu.svg" alt=""><span>Grande salle · 18€</span></p>
         </article>
 
         <article>
             <img src="/medias/item-2-nila.jpg" alt="des machines et des synthétiseurs éclairés" height="208px" width="320px"> 
             <br><span class="genre">Electro</span>
             <h3>Nila (COMPLET)</h3>
-            <img src="/icône/calendrier.svg" alt="Calendrier"> <p>Sam. 16 janv.· 22 h</p>
-            <img src="/icône/lieu.svg" alt="Lieu"> <p>Grande salle · 15€</p>
+            <p class="card-info"><img src="/icône/calendrier.svg" alt=""><span>Sam. 16 janv.· 22 h</span></p>
+            <p class="card-info"><img src="/icône/lieu.svg" alt=""><span>Grande salle · 15€</span></p>
         </article>
 
         <article>
             <img src="/medias/item-3-kassim-et-la-fanfare-du-nord.jpg" alt="des cuivres sur scène" height="208px" width="320px">
             <br><span class="genre">Jazz</span>
             <h3>Kassim et la Fanfare du Nord</h3>
-            <img src="/icône/calendrier.svg" alt="Calendrier"> <p>Jeu. 21 janv.· 20 h</p>
-            <img src="/icône/lieu.svg" alt="Lieu"> <p>Club · 12€</p>
+            <p class="card-info"><img src="/icône/calendrier.svg" alt=""><span>Jeu. 21 janv.· 20 h</span></p>
+            <p class="card-info"><img src="/icône/lieu.svg" alt=""><span>Club · 12€</span></p>
         </article>
 
         <article>
             <img src="/medias/item-4-tremplin-jeunes-talents.jpg" alt="un jeune groupe en répétition" height="auto" width="320px">
             <br><span class="genre">Tous styles</span>
             <h3>Tremplin Jeunes Talents</h3>
-            <img src="/icône/calendrier.svg" alt="Calendrier"> <p>Sam. 23 janv.· 19 h</p>
-            <img src="/icône/lieu.svg" alt="Lieu"> <p>Grande salle · gratuit</p>
+            <p class="card-info"><img src="/icône/calendrier.svg" alt=""><span>Sam. 23 janv.· 19 h</span></p>
+            <p class="card-info"><img src="/icône/lieu.svg" alt=""><span>Grande salle · gratuit</span></p>
         </article>
 
         <article>
             <img src="/medias/item-5-mira-loup.jpg" alt="une chanteuse au micro, lumière douce" height="auto" width="320px">
             <br><span class="genre">Chanson</span>
             <h3>Mira Loup</h3>
-            <img src="/icône/calendrier.svg" alt="Calendrier"> <p>Ven. 29 janv. · 20 h 30</p>
-            <img src="/icône/lieu.svg" alt="Lieu"> <p>Club · 14 €</p>
+            <p class="card-info"><img src="/icône/calendrier.svg" alt=""><span>Ven. 29 janv. · 20 h 30</span></p>
+            <p class="card-info"><img src="/icône/lieu.svg" alt=""><span>Club · 14 €</span></p>
         </article>
         
         <article>
             <img src="/medias/item-6-bruit-blanc.jpg" alt="un rappeur et une foule en contre-jour" height="auto" width="320px">
             <br><span class="genre">Rap</span>
             <h3>Bruit Blanc</h3>
-            <img src="/icône/calendrier.svg" alt="Calendrier"> <p>Sam. 6 févr. · 21 h</p>
-            <img src="/icône/lieu.svg" alt="Lieu"> <p>Grande salle · 20 €</p>
+            <p class="card-info"><img src="/icône/calendrier.svg" alt=""><span>Sam. 6 févr. · 21 h</span></p>
+            <p class="card-info"><img src="/icône/lieu.svg" alt=""><span>Grande salle · 20 €</span></p>
         </article>
 
     </main>

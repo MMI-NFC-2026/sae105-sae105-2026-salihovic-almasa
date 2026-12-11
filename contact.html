@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Accueil</title>
+    <link rel="stylesheet" href="/style.css">
+    <title>Contact - Haute Tension</title>
 </head>
 <body>
     <header>
@@ -34,7 +35,70 @@
     </header>
 
     <main>
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+            <ul>
+                <li><a href="/index.html">Accueil</a></li>
+                <li><span aria-current="page">Contact</span></li>
+            </ul>
+        </nav>
 
+        <h1>Contact</h1>
+        <p>Une question sur un concert, une proposition d’artiste, une envie de devenir bénévole ? Écrivez-nous. Pour les billets, passez par la billetterie.</p>
+
+        <form action="/contact.html" method="post" aria-label="Formulaire de contact">
+            <p>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" autocomplete="name" required>
+            </p>
+
+            <p>
+                <label for="courriel">Courriel</label>
+                <input type="email" id="courriel" name="courriel" autocomplete="email" aria-describedby="aide-courriel" required>
+                <small id="aide-courriel">Pour vous répondre — jamais transmis.</small>
+            </p>
+
+            <p>
+                <label for="telephone">Téléphone (facultatif)</label>
+                <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+            </p>
+
+            <p>
+                <label for="objet">Objet</label>
+                <select id="objet" name="objet" required>
+                    <option value="">Choisir un objet</option>
+                    <option value="billetterie">Billetterie</option>
+                    <option value="benevole">Devenir bénévole</option>
+                    <option value="groupe">Proposer un groupe</option>
+                    <option value="studio">Louer un studio</option>
+                    <option value="autre">Autre</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="8" required></textarea>
+            </p>
+
+            <p>
+                <input type="checkbox" id="donnees" name="donnees" required>
+                <label for="donnees">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+            </p>
+
+            <button type="submit">Envoyer le message</button>
+        </form>
+
+        <section aria-labelledby="nous-trouver">
+            <h2 id="nous-trouver">Nous trouver</h2>
+            <address>
+                <p>3 rue de la Centrale, 25700 Valentigney</p>
+                <p>Billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+                <p><a href="mailto:billetterie@haute-tension.fr">billetterie@haute-tension.fr</a></p>
+                <p><a href="tel:+33353010055">03 53 01 00 55</a></p>
+            </address>
+
+            <h3>Plan d’accès</h3>
+            <p>Une image à fournir.</p>
+        </section>
     </main>
 
     <footer>
