@@ -1,0 +1,19 @@
+# Crédits photographiques — Haute Tension
+
+Toutes les photos viennent d'[Unsplash](https://unsplash.com/?utm_source=sae105_kit&utm_medium=referral) et sont publiées sous la [licence Unsplash](https://unsplash.com/license) : utilisation gratuite, y compris commerciale, sans autorisation à demander. L'attribution n'est pas obligatoire, mais elle est d'usage — et dans ce projet, elle est **attendue** dans la page Mentions légales.
+
+Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les exporter dans la bonne taille et le bon format.
+
+| Fichier | Emplacement | Crédit à reprendre |
+|---|---|---|
+| `accroche.jpg` | Accroche | Photo de [CHRSNDRSN](https://unsplash.com/@chrsndrsn?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/vibrant-stage-lights-illuminate-a-large-energetic-concert-crowd-XdgjISWC2Bg?utm_source=sae105_kit&utm_medium=referral) |
+| `item-1-les-abeilles-electriques.jpg` | Item 1 · Les Abeilles Électriques (et fiche 1) | Photo de [Ning Zhang](https://unsplash.com/@chriszhang0806?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/man-singing-on-stage-in-front-of-people-uGh-hHVPRYI?utm_source=sae105_kit&utm_medium=referral) |
+| `item-2-nila.jpg` | Item 2 · Nila (et fiche 2) | Photo de [Marcela Laskoski](https://unsplash.com/@marcelalaskoski?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/selective-focus-silhouette-photography-of-man-playing-red-lighted-dj-terminal-YrtFlrLo2DQ?utm_source=sae105_kit&utm_medium=referral) |
+| `item-3-kassim-et-la-fanfare-du-nord.jpg` | Item 3 · Kassim et la Fanfare du Nord | Photo de [Chris Bair](https://unsplash.com/@chrisbair?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/person-playing-trumpet-during-night-time-A10y2Eq7OHY?utm_source=sae105_kit&utm_medium=referral) |
+| `item-4-tremplin-jeunes-talents.jpg` | Item 4 · Tremplin jeunes talents | Photo de [Tijs van Leur](https://unsplash.com/@tijsvl?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/people-watching-band-on-the-stage-So6YckShOVA?utm_source=sae105_kit&utm_medium=referral) |
+| `item-5-mira-loup.jpg` | Item 5 · Mira Loup | Photo de [Markus Spiske](https://unsplash.com/@markusspiske?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/silhoutte-of-woman-holding-microphone-i2hfu0fcfus?utm_source=sae105_kit&utm_medium=referral) |
+| `item-6-bruit-blanc.jpg` | Item 6 · Bruit Blanc | Photo de [Chase Fade](https://unsplash.com/@chasefade?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/grayscale-photo-of-man-on-stga-XOLIrILp-vI?utm_source=sae105_kit&utm_medium=referral) |
+| `fiche-1-galerie-1.jpg` | Fiche 1 · galerie | Photo de [Dan Gold](https://unsplash.com/@danielcgold?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/man-playing-drums-PKmjFH8dGMU?utm_source=sae105_kit&utm_medium=referral) |
+| `fiche-1-galerie-2.jpg` | Fiche 1 · galerie | Photo de [Abigail Lynn](https://unsplash.com/@shmabbss?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/crowd-of-people-at-concert-rdmJc2Os4EM?utm_source=sae105_kit&utm_medium=referral) |
+| `fiche-2-galerie-1.jpg` | Fiche 2 · galerie | Photo de [Yvette de Wit](https://unsplash.com/@yvettedewit?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/stage-light-front-of-audience-NYrVisodQ2M?utm_source=sae105_kit&utm_medium=referral) |
+| `fiche-2-galerie-2.jpg` | Fiche 2 · galerie | Photo de [Romina veliz](https://unsplash.com/@rominaveliz?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/man-controlling-dj-controller-DGKJzOmjyS4?utm_source=sae105_kit&utm_medium=referral) |
