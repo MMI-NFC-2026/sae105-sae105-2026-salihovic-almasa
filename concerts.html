@@ -22,7 +22,44 @@
                 <li><span aria-current="page">Concerts</span></li>
             </ul>
         </nav>
+
+        <h1>La programmation</h1>
+        <p>Grande salle : 400 places debout. Club : 120 places, en partie assises. Tarif réduit pour les moins de 25 ans, les demandeurs d’emploi et les adhérents.</p>
         
+        <section class="filtres">
+            <h2>Filtrer la programmation</h2>
+            <form action="/concerts.html" method="get" aria-label="Filtrer par style et par mois">
+                <label for="style">Style :</label>
+                <select name="style" id="style">
+                    <option value="">Tous</option>
+                    <option value="rock">Rock</option>
+                    <option value="electro">Electro</option>
+                    <option value="jazz">Jazz</option>
+                    <option value="tous styles">Tous styles</option>
+                    <option value="chanson">Chanson</option>
+                    <option value="rap">Rap</option>
+                </select>
+
+                <label for="mois">Mois :</label>
+                <select name="mois" id="mois">
+                    <option value="">Tous</option>
+                    <option value="janvier">Janvier</option>
+                    <option value="février">Février</option>
+                    <option value="mars">Mars</option>
+                    <option value="avril">Avril</option>
+                    <option value="mai">Mai</option>
+                    <option value="juin">Juin</option>
+                    <option value="juillet">Juillet</option>
+                    <option value="août">Août</option>
+                    <option value="septembre">Septembre</option>
+                    <option value="octobre">Octobre</option>
+                    <option value="novembre">Novembre</option>
+                    <option value="décembre">Décembre</option>
+                </select>
+                <button type="submit">Filtrer</button>
+            </form>
+        </section>
+
     </main>
 
     <footer>
